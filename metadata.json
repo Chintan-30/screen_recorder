@@ -1,0 +1,6 @@
+{
+  "name": "Lite Screen Recorder",
+  "description": "A very light, simple, and lag-free screen and microphone recording utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
